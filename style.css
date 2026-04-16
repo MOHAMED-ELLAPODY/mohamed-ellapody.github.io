@@ -1,0 +1,99 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-image: url(imgs/my\ photo.jpg);
+}
+
+header {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    background-image: url(imgs/my\ photo.jpg);
+}
+
+nav {
+    background: #555;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-image: url(imgs/my\ photo.jpg);
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    background-image: url(imgs/my\ photo.jpg);
+}
+
+form {
+    text-align: center;
+    margin: 20px;
+    background-image: url(imgs/my\ photo.jpg);
+}
+
+input,
+textarea {
+    margin: 10px;
+    padding: 5px;
+    background-image: url(imgs/my\ photo.jpg);
+}
+
+button {
+    padding: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    background-image: url(imgs/my\ photo.jpg);
+}
+
+button:hover {
+    background: red;
+    background-image: url(imgs/my\ photo.jpg);
+}
+
+footer {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 10px;
+    background-image: url(imgs/my\ photo.jpg);
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 5px;
+    }
+
+    table {
+        width: 100%;
+    }
+}
+
+.mano h2,
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    padding: 20px;
+    margin: 5%;
+}
